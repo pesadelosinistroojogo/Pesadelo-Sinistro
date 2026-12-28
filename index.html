@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — PESADELO SINISTRO</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d0b10;
+      --card: #17131c;
+      --ink: #ece6dc;
+      --muted: #b9ad9f;
+      --gold: #d8ae5e;
+      --line: #3a2d3f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 50% 0%, #251528 0%, var(--bg) 55%);
+      color: var(--ink);
+      font: 16px/1.65 Georgia, "Times New Roman", serif;
+    }
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 48px 22px 80px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 32px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.35);
+    }
+    h1, h2, h3 { color: var(--gold); line-height: 1.2; }
+    h1 { margin: 0 0 6px; font-size: clamp(1.6rem, 4vw, 2.4rem); }
+    h2 { margin-top: 42px; border-top: 1px solid var(--line); padding-top: 26px; }
+    h3 { margin-top: 28px; font-size: 1.05rem; }
+    p, li { color: var(--ink); }
+    .muted { color: var(--muted); }
+    .placeholder { color: #ffd98a; font-weight: bold; }
+    .notice {
+      border-left: 3px solid var(--gold);
+      padding: 10px 16px;
+      background: #201826;
+      margin: 20px 0;
+    }
+    nav { margin: 18px 0 28px; display: flex; gap: 10px; flex-wrap: wrap; }
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: .9rem;
+    }
+    nav a:hover { border-color: var(--gold); color: var(--gold); }
+    code { color: #f0d9a6; }
+    footer { margin-top: 36px; color: var(--muted); font-size: .9rem; }
+    a { color: #f0cf8c; }
+    @media (max-width: 560px) { .card { padding: 22px 18px; } main { padding-top: 26px; } }
+  </style>
+</head>
+<body>
+<main>
+  <article class="card">
+    <h1>Política de Privacidade — PESADELO SINISTRO</h1>
+    <p class="muted">Última atualização: 28 de dezembro de 2026 · Versão 1.0.41 (versionCode 402) · Package: <code>com.pesadelosinistro.game</code></p>
+
+    <nav aria-label="Idiomas">
+      <a href="#pt">Português (Brasil)</a>
+      <a href="#en">English (US)</a>
+    </nav>
+
+    <section id="pt" lang="pt-BR">
+      <h2>Português (Brasil)</h2>
+
+      <div class="notice">
+        <strong>Resumo:</strong> PESADELO SINISTRO é um jogo offline para um jogador.
+        O aplicativo não coleta, não transmite e não compartilha dados pessoais.
+        Não há conta, anúncios, compras dentro do app, analytics, rastreamento ou
+        SDKs de publicidade de terceiros.
+      </div>
+
+      <h3>1. Dados armazenados no dispositivo</h3>
+      <p>O jogo grava localmente, na área privada do aplicativo:</p>
+      <ul>
+        <li>progresso de jogo: saves, checkpoints, autosave, NG+, conquistas, bestiário, fast travel, idioma e preferências;</li>
+        <li>configurações de áudio: volumes de música, voz e efeitos;</li>
+        <li>marcadores internos de instalação/migração para evitar restauração incorreta de saves antigos.</li>
+      </ul>
+      <p>Esses arquivos ficam em caminhos como <code>user://saves_v3/</code> e
+        <code>user://audio.cfg</code>. Eles não são enviados para servidores e não
+        são acessados pelo desenvolvedor.</p>
+
+      <h3>2. Permissões Android e rede</h3>
+      <ul>
+        <li><code>permissions/internet = false</code></li>
+        <li><code>permissions/access_network_state = false</code></li>
+        <li><code>permissions/custom_permissions = []</code></li>
+        <li>Câmera, microfone, localização, contatos, armazenamento externo, telefone, Bluetooth e demais permissões estão desativadas.</li>
+        <li>A inspeção do APK v1.0.41 com <code>aapt2</code> não encontrou declarações <code>uses-permission</code>.</li>
+        <li>Não há chamadas de rede no código de jogo (<code>src/</code>), anúncios, Firebase, analytics, telemetria ou rastreadores.</li>
+      </ul>
+
+      <h3>3. Backup do sistema</h3>
+      <p>O Android pode incluir os dados privados do app em backup do sistema
+        (por exemplo, Google Drive), se o usuário habilitar essa opção no aparelho.
+        Esse backup é controlado pelo sistema operacional e pela conta do usuário,
+        não pelo jogo. O desenvolvedor não recebe esses dados.</p>
+
+      <h3>4. Crianças e classificação</h3>
+      <p>O jogo não é direcionado a crianças menores de 13 anos. Contém violência
+        de fantasia em 2D, atmosfera sombria/gótica e efeitos de sangue estilizados.
+        A classificação indicativa final é definida pela IARC/Google Play.</p>
+
+      <h3>5. Exclusão de dados e contato</h3>
+      <p>Como não há coleta nem conta, não existe dado pessoal em servidor para
+        excluir. Para apagar os dados locais, desinstale o aplicativo ou use
+        <strong>Configurações do Android &gt; Armazenamento &gt; Limpar dados</strong>.</p>
+      <p>Contato de suporte: <a href="mailto:pesadelosinistroojogo@gmail.com">pesadelosinistroojogo@gmail.com</a><br>
+        URL pública desta política: <a href="https://pesadelosinistroojogo.github.io/Pesadelo-Sinistro/">https://pesadelosinistroojogo.github.io/Pesadelo-Sinistro/</a></p>
+
+      <h3>6. Alterações</h3>
+      <p>Se o aplicativo passar a usar anúncios, analytics, conta, cloud save ou
+        qualquer serviço online, esta política será atualizada antes da publicação
+        da nova versão. A data de “Última atualização” no topo será alterada.</p>
+    </section>
+
+    <section id="en" lang="en">
+      <h2>English (US)</h2>
+
+      <div class="notice">
+        <strong>Summary:</strong> PESADELO SINISTRO is an offline, single-player game.
+        The app does not collect, transmit or share personal data. There is no account,
+        advertising, in-app purchase, analytics, tracking or third-party advertising SDK.
+      </div>
+
+      <h3>1. Data stored on the device</h3>
+      <p>The game writes locally, in the app's private sandbox:</p>
+      <ul>
+        <li>game progress: saves, checkpoints, autosave, NG+, achievements, bestiary, fast travel, language and preferences;</li>
+        <li>audio settings: music, voice and SFX volumes;</li>
+        <li>internal install/migration markers to prevent old saves from being restored incorrectly.</li>
+      </ul>
+      <p>These files live under paths such as <code>user://saves_v3/</code> and
+        <code>user://audio.cfg</code>. They are not sent to servers and are not
+        accessed by the developer.</p>
+
+      <h3>2. Android permissions and network</h3>
+      <ul>
+        <li><code>permissions/internet = false</code></li>
+        <li><code>permissions/access_network_state = false</code></li>
+        <li><code>permissions/custom_permissions = []</code></li>
+        <li>Camera, microphone, location, contacts, external storage, phone, Bluetooth and all other permissions are disabled.</li>
+        <li>Inspection of the v1.0.41 APK with <code>aapt2</code> found no <code>uses-permission</code> declarations.</li>
+        <li>There are no network calls in game code (<code>src/</code>), ads, Firebase, analytics, telemetry or trackers.</li>
+      </ul>
+
+      <h3>3. System backup</h3>
+      <p>Android may include the app's private data in system backup (for example,
+        Google Drive), if the user enables that option on the device. That backup is
+        controlled by the operating system and the user's account, not by the game.
+        The developer does not receive that data.</p>
+
+      <h3>4. Children and rating</h3>
+      <p>The game is not directed to children under 13. It contains 2D fantasy
+        violence, a dark/gothic atmosphere and stylized blood effects. The final age
+        rating is determined by IARC/Google Play.</p>
+
+      <h3>5. Data deletion and contact</h3>
+      <p>Because there is no collection and no account, there is no personal data on
+        a server to delete. To erase local data, uninstall the app or use
+        <strong>Android Settings &gt; Storage &gt; Clear data</strong>.</p>
+      <p>Support contact: <a href="mailto:pesadelosinistroojogo@gmail.com">pesadelosinistroojogo@gmail.com</a><br>
+        Public policy URL: <a href="https://pesadelosinistroojogo.github.io/Pesadelo-Sinistro/">https://pesadelosinistroojogo.github.io/Pesadelo-Sinistro/</a></p>
+
+      <h3>6. Changes</h3>
+      <p>If the app starts using ads, analytics, an account, cloud save or any online
+        service, this policy will be updated before the new version is published.
+        The “Last updated” date at the top will change.</p>
+    </section>
+
+    <footer>
+      PESADELO SINISTRO · Política de Privacidade · 28/12/2026
+    </footer>
+  </article>
+</main>
+</body>
+</html>
